@@ -1,0 +1,1 @@
+Have a look at 'settings.py' and ensure all the expected environment variables are setup, then run as normal Django project.
